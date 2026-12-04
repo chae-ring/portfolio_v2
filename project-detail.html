@@ -4,20 +4,30 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-    <meta name="description" content="여채린 포트폴리오 프로젝트 상세" />
+    <title>Project — CHAERIN YEO</title>
+    <meta name="description" content="여채린 포트폴리오 프로젝트 케이스 스터디" />
     <meta name="theme-color" content="#080808" />
-    <title>Project Detail — CHAERIN YEO</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./css/project-detail.css" />
-    <link rel="stylesheet" href="./css/project-detail-theme.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/site.css" />
+    <link rel="stylesheet" href="./css/detail.css" />
   </head>
-  <body>
-    <header class="detail-header"><a class="back-link" href="./index.html#projects">← <span>BACK</span></a></header>
-    <main class="detail-main" id="project-detail" tabindex="-1"></main>
+  <body class="detail-page">
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <header class="site-header is-scrolled">
+      <div class="header-inner">
+        <a class="back-link" href="./index.html#projects"><span aria-hidden="true">←</span> All Projects</a>
+        <a class="brand detail-brand" href="./index.html">CHAERIN YEO<span class="brand-dot" aria-hidden="true"></span></a>
+        <nav class="pager" aria-label="다른 프로젝트" data-pager></nav>
+      </div>
+    </header>
+    <main id="project-detail" tabindex="-1"></main>
+    <dialog class="lightbox" data-lightbox aria-label="이미지 크게 보기">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="닫기">✕</button>
+      <figure><img alt="" data-lightbox-img /><figcaption data-lightbox-caption></figcaption></figure>
+    </dialog>
     <script src="./js/data.js"></script>
     <script src="./js/project-detail.js"></script>
-    <script src="./js/project-detail-media.js"></script>
   </body>
 </html>

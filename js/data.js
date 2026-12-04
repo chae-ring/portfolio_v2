@@ -828,3 +828,130 @@ window.portfolioData = {
   ],
   contacts: { email: "ycl0514@naver.com", github: "https://github.com/chae-ring", linkedin: "https://www.linkedin.com/", formEndpoint: "https://formsubmit.co/ycl0514@naver.com" }
 };
+
+/* ───────────────────────────────────────────────────────────────
+ * 메인 화면 강조 정보 · 프로젝트별 미디어(README 화면/아키텍처) · 핵심 성과
+ * 이미지 출처: 각 프로젝트 GitHub README (assets/media/)
+ * ─────────────────────────────────────────────────────────────── */
+Object.assign(window.portfolioData, {
+  role: "Backend Developer",
+  headline: "데이터가 끊기지 않는 서비스를 만드는 백엔드 개발자",
+  stats: [
+    { value: "6", label: "Team Projects", note: "실시간 · AI · 지도 · 교통" },
+    { value: "2", label: "Team Lead", note: "우당탕탕 팀장 · Bluffing BE 리드" },
+    { value: "Award", label: "LIKELION Hackathon", note: "중앙 해커톤 입상 (MCMoments)" },
+    { value: "Live", label: "In Production", note: "공공기관 GIS 대시보드 운영 중" }
+  ],
+  strengths: [
+    { no: "01", title: "Data Integrity", ko: "데이터 정합성", text: "화면에서 검증한 값도 저장 시점에 서버가 다시 확인합니다. 검증 순서와 저장 경계를 설계해 잘못된 연결과 중복 저장을 막습니다.", refs: ["MCMoments", "tikitaka"] },
+    { no: "02", title: "Real-time Messaging", ko: "실시간 통신", text: "STOMP 브로드캐스트와 개인 목적지를 분리하고, ACK·재동기화와 방별 최신 예약 확인으로 누락과 뒤늦은 실행을 처리합니다.", refs: ["Bluffing", "tikitaka"] },
+    { no: "03", title: "Resilient External Data", ko: "외부 데이터 안정성", text: "외부 API가 비거나 호출 제한이 있어도 서비스가 멈추지 않도록 적재·캐싱하고, 축적한 기록으로 누락 구간을 보완합니다.", refs: ["버스온단", "GIS 대시보드"] },
+    { no: "04", title: "AI & Search", ko: "AI 연동 · 검색", text: "임베딩을 미리 저장하고 pgvector 코사인 거리로 범위를 좁혀 유사 질문을 찾습니다. 검색은 실측 비교로 Full-Text Index를 선택했습니다.", refs: ["tikitaka", "Hab-eat"] }
+  ],
+  projectOrder: ["tikitaka", "mcm-moments", "udangtang", "busondan", "bluffing", "habeat"]
+});
+
+(() => {
+  const M = "./assets/media/";
+  const extras = {
+    tikitaka: {
+      tagline: "강의자료 · 질문 · 필기를 잇는 AI 학습 플랫폼",
+      domain: "EdTech · AI",
+      cover: { type: "image", src: M + "tikitaka-question.webp", fit: "cover" },
+      highlights: [
+        "AI 서버가 질문을 강의 관련/기타로 분류하고 768차원 임베딩 생성",
+        "pgvector 코사인 거리로 같은 자료·카테고리 내 유사 질문 Top 5 조회",
+        "교수·조교·학생 역할과 조교 세부 권한 기반 Space 접근 제어",
+        "VAPID Web Push로 서비스 밖에서도 강의 이벤트 전달"
+      ],
+      gallery: [
+        { src: M + "tikitaka-question.webp", caption: "슬라이드 위치에 질문 등록 · 답변 확인" },
+        { src: M + "tikitaka-archive.webp", caption: "자료·카테고리별 질문 탐색" },
+        { src: M + "tikitaka-note.webp", caption: "슬라이드 위 실시간 필기" },
+        { src: M + "tikitaka-dashboard.webp", caption: "학기 시간표 · 과제 대시보드" }
+      ],
+      architecture: { src: M + "tikitaka-architecture.jpg", caption: "Cloudflare Pages · Nginx · Spring Boot · FastAPI AI Server · RDS PostgreSQL(pgvector) · S3" }
+    },
+    "mcm-moments": {
+      tagline: "구매의 순간을 AI 아트워크 보증서로 남기는 디지털 다이어리",
+      domain: "Commerce · AI",
+      cover: { type: "video", src: "./assets/videos/mcm-moments-cover.mp4", fit: "contain" },
+      highlights: [
+        "Google OAuth 2.0 로그인 → JWT 발급 → Security 필터까지 하나의 인증 흐름",
+        "시리얼 검증 순서를 재설계해 실패 원인별로 다른 안내 제공",
+        "시리얼·아트워크·구매 기록의 관계를 최종 저장 시점에 서버에서 재검증"
+      ],
+      gallery: [
+        { src: M + "mcm-home.jpg", caption: "홈", phone: true },
+        { src: M + "mcm-register.jpg", caption: "제품 시리얼 등록", phone: true },
+        { src: M + "mcm-story.jpg", caption: "구매 사연 기록", phone: true },
+        { src: M + "mcm-artwork.jpg", caption: "AI 아트워크 보증서", phone: true },
+        { src: M + "mcm-collections.png", caption: "My Collection", phone: true },
+        { src: M + "mcm-recommendation.jpg", caption: "다음 컬렉션 추천", phone: true }
+      ],
+      architecture: { src: M + "mcm-architecture.webp", caption: "Cloudflare Tunnel · Nginx 리버스 프록시 · React · Spring Boot · PostgreSQL (Gabia Cloud)" },
+      erd: { src: M + "mcm-erd.webp", caption: "사용자 · 제품 · 시리얼 · 아트워크 · 구매 기록 ERD" }
+    },
+    udangtang: {
+      tagline: "지역 프로젝트의 의뢰부터 참여·운영을 지도로 연결하는 플랫폼",
+      domain: "GIS · IoT",
+      cover: { type: "video", src: "./assets/videos/udangtang-cover.mp4", fit: "contain" },
+      highlights: [
+        "지역·상태별 지도 조회, 의뢰·참여 신청, 관리자 승인·반려·통계 API",
+        "ESP32-S3 ToF·mmWave·음향·조도 데이터를 0~100 ‘공간의 숨결’ 지표로 정규화",
+        "운영 배포 중 CORS Preflight·API 주소 누락 해결, Spring Profile로 DB 설정 분리"
+      ],
+      gallery: [
+        { src: "./assets/images/project-udangtang-map.png", caption: "지도 기반 프로젝트 아카이빙" },
+        { src: "./assets/images/project-udangtang-poster.png", caption: "프로젝트 우당탕탕" }
+      ]
+    },
+    busondan: {
+      tagline: "죽전역 지하철 · 학교행 버스 도착 정보를 한 화면에",
+      domain: "Mobility",
+      cover: { type: "image", src: M + "busondan-app.webp", fit: "cover" },
+      highlights: [
+        "경기버스·지하철 실시간 API 응답을 공통 도착 정보 형태로 가공",
+        "실시간 응답이 비면 축적한 운행 기록으로 시간표 기반 도착 정보 보완",
+        "Redis 캐싱으로 외부 API 수집과 사용자 조회 요청을 분리"
+      ],
+      gallery: [
+        { src: M + "busondan-bus.webp", caption: "정류장별 버스 도착 · 예상 시간표", phone: true },
+        { src: M + "busondan-subway.webp", caption: "죽전역 수인분당선 도착 · 시간표", phone: true },
+        { src: "./assets/images/busondan-detail-overview.png", caption: "서비스 개요" }
+      ]
+    },
+    bluffing: {
+      tagline: "마피아 게임으로 세대를 잇는 실시간 채팅·투표 서비스",
+      domain: "Real-time",
+      cover: { type: "image", src: "./assets/images/project-bluffing-mockup.png", fit: "contain" },
+      highlights: [
+        "STOMP 방 브로드캐스트와 사용자 개인 알림 경로 분리, JWT 연결 인증",
+        "조건별 매칭 대기열로 대기 사용자를 게임 방에 연결",
+        "방별 최신 예약 확인으로 교체된 게임 타이머의 뒤늦은 실행 차단"
+      ],
+      gallery: [
+        { src: M + "bluffing-main.png", caption: "메인", phone: true },
+        { src: M + "bluffing-round.png", caption: "라운드 시작", phone: true },
+        { src: M + "bluffing-chat.png", caption: "실시간 채팅", phone: true },
+        { src: M + "bluffing-vote.png", caption: "투표", phone: true },
+        { src: M + "bluffing-result.png", caption: "결과", phone: true }
+      ]
+    },
+    habeat: {
+      tagline: "사진 한 장으로 식단과 영양을 기록하는 건강 관리 서비스",
+      domain: "Health · AI",
+      cover: { type: "image", src: M + "habeat-app.webp", fit: "cover" },
+      highlights: [
+        "FastAPI 음식 인식 서버와 연동해 인식 결과를 식단 등록 흐름에 연결",
+        "LIKE와 성능을 비교해 MySQL Full-Text Search로 음식 검색 구현",
+        "UTC→KST 변환을 공통 함수로 통일해 끼니 분류 오류 해결"
+      ],
+      gallery: [
+        { src: M + "habeat-record.webp", caption: "사진 인식 → 식단 등록", phone: true },
+        { src: M + "habeat-habit.webp", caption: "건강 챌린지 · 출석 도장", phone: true }
+      ]
+    }
+  };
+  window.portfolioData.projects.forEach((project) => Object.assign(project, extras[project.id] || {}));
+})();
