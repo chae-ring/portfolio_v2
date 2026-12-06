@@ -185,7 +185,7 @@ a.pi-row:hover i { opacity: 1; }
 .project-no span { color: var(--dim); }
 .project-content h3 { margin: 0; font-size: clamp(30px, 3vw, 40px); line-height: 1.1; letter-spacing: -.02em; }
 .project-tagline { margin: 10px 0 16px; font-size: 16px; font-weight: 600; color: #e2e2de; }
-.project-summary { margin: 0 0 22px; color: var(--muted); font-size: 14.5px; line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.project-summary { margin: 0 0 22px; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
 .project-highlights { margin: 0 0 22px; padding: 18px 20px; border-radius: 14px; background: rgba(217, 245, 109, .04); border: 1px solid rgba(217, 245, 109, .14); }
 .project-highlights .mini-label { color: var(--accent); margin-bottom: 10px; }
 .project-highlights ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
