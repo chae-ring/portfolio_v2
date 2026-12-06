@@ -48,7 +48,7 @@
   const showcase = `
     ${coverMedia()}
     ${wides.length ? `<div class="shots-wide count-${Math.min(wides.length, 4)}">${wides.map((item) => figure(item)).join('')}</div>` : ''}
-    ${phones.length ? `<div class="shots-phone">${phones.map((item) => figure(item, 'is-phone')).join('')}</div>` : ''}`;
+    ${phones.length ? `<div class="shots-phone${project.uniformPhones ? ' uniform' : ''}">${phones.map((item) => figure(item, 'is-phone')).join('')}</div>` : ''}`;
   const diagrams = [project.architecture && { ...project.architecture, label: 'System Architecture' }, project.erd && { ...project.erd, label: 'ERD' }].filter(Boolean);
 
   /* ---------- sections ---------- */
