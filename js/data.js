@@ -25,7 +25,7 @@ window.portfolioData = {
       skills: ["Spring 스터디 운영", "해커톤 행사 준비", "팀 프로젝트 협업", "아이디어 구체화", "커뮤니티 운영"]
     },
     {
-      id: "kakao-tech-for-impact", title: "Kakao Tech for Impact Campus 1기", company: "Kakao Tech for Impact Campus 1기", period: "Mar 2026 — Jun 2026",
+      id: "kakao-tech-for-impact", title: "Kakao Tech for Impact Campus 1기", company: "사회문제 해결을 위한 기술 프로젝트", period: "Mar 2026 — Jun 2026",
       description: "팀장 겸 백엔드·프론트엔드 개발자로 지역 프로젝트의 의뢰·모집·참여·운영을 지도와 연결한 ‘프로젝트 우당탕탕’을 개발했습니다. ESP32-S3 센서로 수집한 공간 데이터를 지표화해 지도에 시각화하고, 서비스를 AWS 환경에 배포했습니다.",
       highlights: ["사회혁신가와 현장 요구를 정리해 프로젝트 의뢰부터 참여·운영·아카이빙까지 이어지는 서비스 흐름과 기능으로 구체화", "Spring Boot로 지역·상태별 지도 조회, 프로젝트 상세, 의뢰·참여 신청 API와 관리자 승인·반려 및 통계 기능 구현", "ESP32-S3의 ToF·mmWave·음향·조도 센서 데이터를 처리하고, 공간 활성도를 0~100 지표로 정규화해 지도에 표시", "운영 배포 중 프론트엔드 API 주소 누락과 CORS Preflight 문제를 해결하고, PostgreSQL 운영 설정을 환경변수로 분리해 AWS 배포 구성 보완"],
       skills: ["Java·Spring Boot", "React·Vite", "PostgreSQL", "Naver Maps API", "ESP32-S3 센서 데이터", "AWS·Docker", "GitHub Actions"]
