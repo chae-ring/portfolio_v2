@@ -875,7 +875,7 @@ Object.assign(window.portfolioData, {
     "mcm-moments": {
       tagline: "구매의 순간을 AI 아트워크 보증서로 남기는 디지털 다이어리",
       domain: "Commerce · AI",
-      cover: { type: "video", src: "./assets/videos/mcm-moments-cover.mp4", fit: "contain" },
+      cover: { type: "image", src: M + "mcm-demo.webp", fit: "contain" },
       highlights: [
         "Google OAuth 2.0 로그인 → JWT 발급 → Security 필터까지 하나의 인증 흐름",
         "시리얼 검증 순서를 재설계해 실패 원인별로 다른 안내 제공",
@@ -895,7 +895,7 @@ Object.assign(window.portfolioData, {
     udangtang: {
       tagline: "지역 프로젝트의 의뢰부터 참여·운영을 지도로 연결하는 플랫폼",
       domain: "GIS · IoT",
-      cover: { type: "video", src: "./assets/videos/udangtang-cover.mp4", fit: "contain" },
+      cover: { type: "image", src: M + "udangtang-demo.webp", fit: "contain" },
       highlights: [
         "지역·상태별 지도 조회, 의뢰·참여 신청, 관리자 승인·반려·통계 API",
         "ESP32-S3 ToF·mmWave·음향·조도 데이터를 0~100 ‘공간의 숨결’ 지표로 정규화",
@@ -909,7 +909,7 @@ Object.assign(window.portfolioData, {
     busondan: {
       tagline: "죽전역 지하철 · 학교행 버스 도착 정보를 한 화면에",
       domain: "Mobility",
-      cover: { type: "image", src: M + "busondan-app.webp", fit: "cover" },
+      cover: { type: "image", src: M + "busondan-demo.webp", fit: "contain" },
       highlights: [
         "경기버스·지하철 실시간 API 응답을 공통 도착 정보 형태로 가공",
         "실시간 응답이 비면 축적한 운행 기록으로 시간표 기반 도착 정보 보완",
@@ -941,7 +941,7 @@ Object.assign(window.portfolioData, {
     habeat: {
       tagline: "사진 한 장으로 식단과 영양을 기록하는 건강 관리 서비스",
       domain: "Health · AI",
-      cover: { type: "image", src: M + "habeat-app.webp", fit: "cover" },
+      cover: { type: "image", src: M + "habeat-demo.webp", fit: "contain" },
       highlights: [
         "FastAPI 음식 인식 서버와 연동해 인식 결과를 식단 등록 흐름에 연결",
         "LIKE와 성능을 비교해 MySQL Full-Text Search로 음식 검색 구현",
