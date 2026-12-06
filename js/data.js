@@ -855,10 +855,10 @@ Object.assign(window.portfolioData, {
   role: "Backend Developer",
   headline: "데이터가 끊기지 않는 서비스를 만드는 백엔드 개발자",
   strengths: [
-    { no: "01", title: "Data Integrity", ko: "데이터 정합성", text: "화면에서 검증한 값도 저장 시점에 서버가 다시 확인합니다. 검증 순서와 저장 경계를 설계해 잘못된 연결과 중복 저장을 막습니다.", refs: ["MCMoments", "tikitaka"] },
-    { no: "02", title: "Real-time Messaging", ko: "실시간 통신", text: "STOMP 브로드캐스트와 개인 목적지를 분리하고, ACK·재동기화와 방별 최신 예약 확인으로 누락과 뒤늦은 실행을 처리합니다.", refs: ["Bluffing", "tikitaka"] },
-    { no: "03", title: "Resilient External Data", ko: "외부 데이터 안정성", text: "외부 API가 비거나 호출 제한이 있어도 서비스가 멈추지 않도록 적재·캐싱하고, 축적한 기록으로 누락 구간을 보완합니다.", refs: ["버스온단", "GIS 대시보드"] },
-    { no: "04", title: "AI & Search", ko: "AI 연동 · 검색", text: "임베딩을 미리 저장하고 pgvector 코사인 거리로 범위를 좁혀 유사 질문을 찾습니다. 검색은 실측 비교로 Full-Text Index를 선택했습니다.", refs: ["tikitaka", "Hab-eat"] }
+    { no: "01", title: "Data Integrity", ko: "데이터 정합성", text: "데이터의 정확성과 일관성을 중요하게 생각합니다. 데이터 간의 관계와 제약 조건을 고려하고, 예외 상황에서도 신뢰할 수 있는 데이터 처리 구조를 설계합니다." },
+    { no: "02", title: "Scalable Architecture", ko: "확장 가능한 아키텍처", text: "서비스의 현재 요구사항뿐만 아니라 변화하는 운영 환경을 고려합니다. 기능 간 의존성을 줄이고, 서비스의 성장에 유연하게 대응할 수 있는 구조를 고민합니다." },
+    { no: "03", title: "Reliability & Performance", ko: "안정성과 성능", text: "정상적인 동작뿐만 아니라 장애와 예외 상황까지 고려합니다. 실제 데이터를 기반으로 병목 지점을 파악하고, 안정적인 사용자 경험을 제공하기 위해 개선합니다." },
+    { no: "04", title: "Engineering Decisions", ko: "근거 있는 기술적 판단", text: "기술 자체보다 해결하고자 하는 문제에 집중합니다. 다양한 해결 방식의 장단점을 비교하고, 서비스의 특성과 요구사항에 적합한 기술을 선택합니다." }
   ],
   projectOrder: ["tikitaka", "decko", "mcm-moments", "udangtang", "busondan", "bluffing", "habeat"]
 });
