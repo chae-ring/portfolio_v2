@@ -60,6 +60,8 @@
 .shot.is-phone { flex: 0 0 clamp(180px, 22%, 240px); scroll-snap-align: start; }
 .shot.is-phone button { border-radius: 22px; background: #0d0d0d; padding: 6px; }
 .shot.is-phone img { border-radius: 16px; }
+.shots-phone.uniform { display: grid; grid-template-columns: repeat(6, 1fr); overflow: visible; }
+.shots-phone.uniform .shot.is-phone { flex: none; min-width: 0; }
 .shots-phone.uniform .shot.is-phone img { aspect-ratio: 467 / 883; object-fit: contain; background: #0d0d0d; }
 
 .diagram { margin: 0 0 32px; }
@@ -128,3 +130,4 @@
   .shot.is-phone { flex-basis: 62%; }
   .next-arrow { width: 56px; height: 56px; font-size: 20px; }
 }
+@media (max-width: 900px) { .shots-phone.uniform { display: flex; overflow-x: auto; } .shots-phone.uniform .shot.is-phone { flex: 0 0 62%; } }
