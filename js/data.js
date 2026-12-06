@@ -26,7 +26,7 @@ window.portfolioData = {
     },
     {
       id: "kakao-tech-for-impact", title: "Kakao Tech for Impact Campus 1기", company: "사회문제 해결을 위한 기술 프로젝트", period: "Mar 2026 — Jun 2026",
-      description: "팀장 겸 백엔드·프론트엔드 개발자로 지역 프로젝트의 의뢰·모집·참여·운영을 지도와 연결한 ‘프로젝트 우당탕탕’을 개발했습니다. ESP32-S3 센서로 수집한 공간 데이터를 지표화해 지도에 시각화하고, 서비스를 AWS 환경에 배포했습니다.",
+      description: "팀장 겸 백엔드·프론트엔드 개발자로 지역 프로젝트의 의뢰·모집·참여·운영을 지도와 연결한 ‘Project UDTT’을 개발했습니다. ESP32-S3 센서로 수집한 공간 데이터를 지표화해 지도에 시각화하고, 서비스를 AWS 환경에 배포했습니다.",
       highlights: ["사회혁신가와 현장 요구를 정리해 프로젝트 의뢰부터 참여·운영·아카이빙까지 이어지는 서비스 흐름과 기능으로 구체화", "Spring Boot로 지역·상태별 지도 조회, 프로젝트 상세, 의뢰·참여 신청 API와 관리자 승인·반려 및 통계 기능 구현", "ESP32-S3의 ToF·mmWave·음향·조도 센서 데이터를 처리하고, 공간 활성도를 0~100 지표로 정규화해 지도에 표시", "운영 배포 중 프론트엔드 API 주소 누락과 CORS Preflight 문제를 해결하고, PostgreSQL 운영 설정을 환경변수로 분리해 AWS 배포 구성 보완"],
       skills: ["Java·Spring Boot", "React·Vite", "PostgreSQL", "Naver Maps API", "ESP32-S3 센서 데이터", "AWS·Docker", "GitHub Actions"]
     },
@@ -50,7 +50,6 @@ window.portfolioData = {
       title: "MCMoments",
       summary: "MCM의 첫 구매 경험을 단순한 구매 이력으로 남기는 데서 그치지 않고, 구매 당시의 감정과 사연까지 기록하는 디지털 다이어리입니다. 시리얼을 인증하면 사연을 담은 AI 아트워크 보증서를 만들고, 보유 제품을 바탕으로 다음 컬렉션도 추천합니다.",
       image: "./assets/videos/mcm-moments-cover.mp4",
-      mediaType: "video",
       tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Java", "Spring Boot", "Spring Security", "Spring Data JPA", "PostgreSQL", "Google OAuth 2.0", "JWT", "OpenAI API", "Nginx"],
       period: "2026.07 — 2026.08",
       role: "Backend",
@@ -420,17 +419,16 @@ window.portfolioData = {
     {
       id: "udangtang",
       type: "WEB",
-      title: "프로젝트 우당탕탕",
+      title: "Project UDTT",
       summary: "지역에서 진행되는 프로젝트를 지도 기반으로 아카이빙하고, 프로젝트 의뢰부터 참여 신청·운영 관리까지 연결해드리는 지역 프로젝트 플랫폼입니다. 완료된 프로젝트는 지역별 사례로 기록하고, 사용자는 모집 중인 프로젝트를 확인해 직접 참여할 수 있도록 구성했습니다. 또한 IoT 센서를 활용해 공간의 인원·움직임·소음·조도 데이터를 수집하고, 이를 ‘공간의 숨결’ 지수로 변환해 공간의 활성 상태를 시각화했습니다.",
       image: "./assets/videos/udangtang-cover.mp4",
-      mediaType: "video",
       tech: ["React", "Vite", "Naver Maps API", "Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Spring Security", "JWT", "Docker", "GitHub Actions", "ESP32-S3", "Arduino"],
       period: "2026.03 — 2026.06",
       role: "Backend · Frontend",
       people: "4명",
       detail: "지역 기반 프로젝트의 의뢰·참여·운영 관리를 하나의 흐름으로 연결하고, ESP32-S3 센서 데이터를 수집·분석해 지도 위 공간 활성 상태로 시각화했습니다.",
       functionIntro: [
-        "프로젝트 우당탕탕은 단순히 프로젝트 사례를 보여주는 웹사이트가 아니라, 의뢰 → 모집 → 참여 → 실행 → 기록으로 이어지는 프로젝트 운영 흐름을 하나의 서비스 안에서 연결하는 것을 목표로 했습니다.",
+        "Project UDTT는 단순히 프로젝트 사례를 보여주는 웹사이트가 아니라, 의뢰 → 모집 → 참여 → 실행 → 기록으로 이어지는 프로젝트 운영 흐름을 하나의 서비스 안에서 연결하는 것을 목표로 했습니다.",
         "백엔드 개발을 중심으로 프로젝트 조회·의뢰·참여 신청·관리자 운영 기능과 데이터 구조를 구현했고, 관리자 및 사용자 웹 화면의 API 연동과 배포 과정에도 함께 참여했습니다."
       ],
       sections: [
@@ -876,7 +874,7 @@ window.portfolioData = {
     { type: "WEB APP", title: "버스온단", subtitle: "통학길에 필요한 캠퍼스 버스·지하철 도착 정보를 한눈에 확인하는 서비스", id: "busondan" },
     { type: "PWA", title: "HAB-EAT", subtitle: "AI 음식 인식과 영양 기록으로 건강한 식습관 형성을 돕는 서비스", id: "habeat" },
     { type: "WEB", title: "tikitaka", subtitle: "강의 중 질문과 필기를 연결하고, AI 질문 분류와 유사 질문 탐색으로 수업 참여와 복습을 돕는 학습 플랫폼", id: "tikitaka" },
-    { type: "WEB", title: "프로젝트 우당탕탕", subtitle: "지역의 프로젝트 의뢰부터 참여·운영·기록까지 연결하는 협업 플랫폼", id: "udangtang" },
+    { type: "WEB", title: "Project UDTT", subtitle: "지역의 프로젝트 의뢰부터 참여·운영·기록까지 연결하는 협업 플랫폼", id: "udangtang" },
     { type: "WEB APP", title: "Bluffing", subtitle: "마피아 게임 규칙을 활용한 세대 간 소통형 실시간 채팅·투표 서비스", id: "bluffing" },
     { type: "DESKTOP APP", title: "Decko", subtitle: "AI 에이전트와 대화하며 발표 자료를 만들고 편집 가능한 PPTX로 내보내는 데스크톱 앱", id: "decko" }
   ],
@@ -929,7 +927,9 @@ Object.assign(window.portfolioData, {
         "시리얼 검증 순서를 재설계해 실패 원인별로 다른 안내 제공",
         "시리얼·아트워크·구매 기록의 관계를 최종 저장 시점에 서버에서 재검증"
       ],
+      uniformPhones: true,
       gallery: [
+        { src: M + "mcm-demo.webp", caption: "시리얼 등록부터 AI 아트워크 보증서 발급, 추천까지" },
         { src: M + "mcm-home.jpg", caption: "홈", phone: true },
         { src: M + "mcm-register.jpg", caption: "제품 시리얼 등록", phone: true },
         { src: M + "mcm-story.jpg", caption: "구매 사연 기록", phone: true },
@@ -950,8 +950,10 @@ Object.assign(window.portfolioData, {
         "운영 배포 중 CORS Preflight·API 주소 누락 해결, Spring Profile로 DB 설정 분리"
       ],
       gallery: [
-        { src: "./assets/images/project-udangtang-map.png", caption: "지도 기반 프로젝트 아카이빙" },
-        { src: "./assets/images/project-udangtang-poster.png", caption: "프로젝트 우당탕탕" }
+        { src: M + "udtt-explore.webp", caption: "지도에서 프로젝트 탐색 · 공간의 숨결" },
+        { src: M + "udtt-recruit.webp", caption: "참여 모집 · 프로젝트 상세" },
+        { src: M + "udtt-apply.webp", caption: "프로젝트 참여 신청" },
+        { src: M + "udtt-request.webp", caption: "프로젝트 의뢰" }
       ]
     },
     busondan: {
