@@ -12,7 +12,6 @@
 
   /* ---------- HERO ---------- */
   list('focus', data.focus.map((item) => `<li>${item}</li>`).join(''));
-  list('solved', data.solved.map((item) => `<a class="solved-card" href="./project-detail.html?id=${encodeURIComponent(item.id)}#troubleshooting"><span class="solved-project">${item.project}</span><span class="solved-problem">${item.problem}</span><span class="solved-fix"><i aria-hidden="true">→</i>${item.fix}</span></a>`).join(''));
   const marqueeItems = [...new Set(data.skills.flatMap((group) => group.items).concat(['pgvector', 'FastAPI', 'eGovFrame', 'GIS']))];
   const marqueeRow = marqueeItems.map((item) => `<span>${item}</span><i>✦</i>`).join('');
   list('marquee', marqueeRow + marqueeRow);

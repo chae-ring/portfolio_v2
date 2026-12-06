@@ -836,12 +836,6 @@ window.portfolioData = {
 Object.assign(window.portfolioData, {
   role: "Backend Developer",
   headline: "데이터가 끊기지 않는 서비스를 만드는 백엔드 개발자",
-  solved: [
-    { project: "버스온단", id: "busondan", problem: "실시간 API 응답이 비면 도착 정보가 통째로 사라짐", fix: "축적한 운행 기록으로 시간표 기반 도착 정보 보완" },
-    { project: "Hab-eat", id: "habeat", problem: "한글 음식명 검색, LIKE로는 성능 한계", fix: "실측 비교 후 ngram Full-Text Index 적용" },
-    { project: "Bluffing", id: "bluffing", problem: "교체된 게임 타이머가 뒤늦게 실행됨", fix: "방별 최신 예약 확인으로 오래된 예약 무시" },
-    { project: "MCMoments", id: "mcm-moments", problem: "등록 실패가 전부 같은 오류로 표시됨", fix: "검증 순서를 재설계해 원인별 메시지 반환" }
-  ],
   strengths: [
     { no: "01", title: "Data Integrity", ko: "데이터 정합성", text: "화면에서 검증한 값도 저장 시점에 서버가 다시 확인합니다. 검증 순서와 저장 경계를 설계해 잘못된 연결과 중복 저장을 막습니다.", refs: ["MCMoments", "tikitaka"] },
     { no: "02", title: "Real-time Messaging", ko: "실시간 통신", text: "STOMP 브로드캐스트와 개인 목적지를 분리하고, ACK·재동기화와 방별 최신 예약 확인으로 누락과 뒤늦은 실행을 처리합니다.", refs: ["Bluffing", "tikitaka"] },
