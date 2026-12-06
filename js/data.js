@@ -37,7 +37,7 @@ window.portfolioData = {
       skills: ["Java·Spring Boot", "Spring WebSocket·STOMP", "JWT", "매칭 대기열·비동기 처리", "Docker", "Kubernetes 기초", "팀 리딩·파트 협업"]
     },
     {
-      id: "taba", title: "TMAX ACADEMY TABA 6기", company: "TABA 6기 개발 교육 및 팀 프로젝트", period: "Sep 2024 — Dec 2024",
+      id: "taba", title: "TMAX ACADEMY TABA 6기", company: "AI·빅데이터 기반 실무형 SW 개발 교육", period: "Sep 2024 — Dec 2024",
       description: "AI·빅데이터 기반 SW 개발 과정을 이수하고, 팀 프로젝트 HAB-EAT에서 백엔드 개발을 맡아 AI 음식 인식 결과가 식단 기록과 영양 통계로 이어지는 서비스를 구현했습니다.",
       highlights: ["AI·빅데이터 처리를 위한 SW 개발 교육과 팀 프로젝트 수행", "NestJS·TypeScript·Prisma·MySQL을 활용해 음식 검색, 식단 등록, 영양 통계 API 구현", "FastAPI 기반 음식 인식 서버와 서비스 백엔드를 연동해 이미지 인식 결과를 식단 등록 흐름에 연결", "검색어 기반 음식 조회와 페이지네이션, MySQL Full-Text Index를 적용해 음식 검색 기능 구현", "식단 데이터와 일별 영양 통계를 분리해 날짜별 조회 및 영양 섭취량 집계 구현"],
       skills: ["NestJS·TypeScript", "REST API 설계·구현", "Prisma·MySQL", "AI 서버 연동", "검색·페이지네이션", "식단·영양 데이터 모델링"]
