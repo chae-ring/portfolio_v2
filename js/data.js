@@ -924,7 +924,7 @@ Object.assign(window.portfolioData, {
     bluffing: {
       tagline: "마피아 게임으로 세대를 잇는 실시간 채팅·투표 서비스",
       domain: "Real-time",
-      cover: { type: "image", src: "./assets/images/project-bluffing-mockup.png", fit: "contain" },
+      cover: { type: "image", src: M + "bluffing-demo.webp", fit: "contain" },
       highlights: [
         "STOMP 방 브로드캐스트와 사용자 개인 알림 경로 분리, JWT 연결 인증",
         "조건별 매칭 대기열로 대기 사용자를 게임 방에 연결",
