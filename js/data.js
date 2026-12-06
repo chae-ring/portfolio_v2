@@ -32,9 +32,9 @@ window.portfolioData = {
     },
     {
       id: "goormthon-univ", title: "구름톤UNIV 4기", company: "대학생 IT 연합 동아리 · 백엔드 미르미", period: "Mar 2025 — Sep 2025",
-      description: "교내 FAIL 세미나에서 배움과 실패 경험을 나누고, 연합 스터디로 Docker·Kubernetes를 학습했습니다. 카카오×구름 시즌톤 팀 프로젝트에서는 BE 팀장으로 Bluffing(마피아 게임 규칙을 활용해 세대 간 대화를 잇는 소통 서비스)의 실시간 채팅·투표 백엔드를 구현했습니다.",
-      highlights: ["교내 FAIL 세미나에서 개발 과정의 실패와 배운 점을 공유하고, 구성원들의 경험을 함께 돌아보는 자리 마련", "연합 스터디에서 Docker와 Kubernetes의 핵심 개념을 학습하며 컨테이너 기반 배포·오케스트레이션 이해 확장", "Bluffing(세대 간 소통형 마피아 게임 서비스) BE 팀장으로 STOMP WebSocket·JWT 연결 인증, 사용자 매칭 대기열, 게임 단계 타이머를 구현", "기획·프론트엔드 파트와 기능 및 데이터 흐름을 조율해 세대 간 대화와 투표를 연결하는 실시간 서비스 구현"],
-      skills: ["Java·Spring Boot", "Spring WebSocket·STOMP", "JWT", "매칭 대기열·비동기 처리", "Docker", "Kubernetes 기초", "팀 리딩·파트 협업"]
+      description: "교내 FAIL 세미나에서 배움과 실패 경험을 나누고, 연합 스터디로 Docker·Kubernetes를 학습했습니다. 카카오×구름 시즌톤 팀 프로젝트에서는 백엔드 개발자로 Bluffing(마피아 게임 규칙을 활용해 세대 간 대화를 잇는 소통 서비스)의 실시간 채팅·투표 백엔드를 구현했습니다.",
+      highlights: ["교내 FAIL 세미나에서 개발 과정의 실패와 배운 점을 공유하고, 구성원들의 경험을 함께 돌아보는 자리 마련", "연합 스터디에서 Docker와 Kubernetes의 핵심 개념을 학습하며 컨테이너 기반 배포·오케스트레이션 이해 확장", "Bluffing(세대 간 소통형 마피아 게임 서비스) 백엔드 개발자로 STOMP WebSocket·JWT 연결 인증, 사용자 매칭 대기열, 게임 단계 타이머를 구현", "기획·프론트엔드 파트와 기능 및 데이터 흐름을 조율해 세대 간 대화와 투표를 연결하는 실시간 서비스 구현"],
+      skills: ["Java·Spring Boot", "Spring WebSocket·STOMP", "JWT", "매칭 대기열·비동기 처리", "Docker", "Kubernetes 기초", "파트 협업"]
     },
     {
       id: "taba", title: "TMAX ACADEMY TABA 6기", company: "AI·빅데이터 기반 실무형 SW 개발 교육", period: "Sep 2024 — Dec 2024",
@@ -723,11 +723,11 @@ window.portfolioData = {
       detailImage: "./assets/images/project-bluffing-mockup.png",
       tech: ["Java", "Spring Boot", "Spring WebSocket", "STOMP", "Spring Security", "JWT", "MySQL"],
       period: "2025.03 — 2025.09",
-      role: "Backend Team Lead",
+      role: "Backend",
       people: "6명",
-      detail: "구름톤UNIV 시즌톤 프로젝트의 백엔드 팀장으로 매칭·실시간 게임 서버 기능을 구현하고 백엔드 작업을 맡았습니다.",
+      detail: "구름톤UNIV 시즌톤 프로젝트에서 백엔드 개발자로 매칭·실시간 게임 서버 기능을 구현했습니다.",
       functionIntro: [
-        "구름톤UNIV 시즌톤에서 백엔드 팀장으로 참여해 플레이어가 매칭된 뒤 채팅·투표·결과 확인까지 이어지는 게임 서버 흐름을 구현했습니다. 맡은 서버 기능을 메시지 전달 경로와 방 상태 전이 기준으로 나눠 개발했습니다.",
+        "구름톤UNIV 시즌톤에서 백엔드 개발자로 참여해 플레이어가 매칭된 뒤 채팅·투표·결과 확인까지 이어지는 게임 서버 흐름을 구현했습니다. 맡은 서버 기능을 메시지 전달 경로와 방 상태 전이 기준으로 나눠 개발했습니다.",
         "실시간 통신은 Spring WebSocket과 STOMP를 사용했습니다. 방 전체 이벤트와 사용자 개인 알림을 구분하고, JWT로 STOMP 연결을 인증했습니다."
       ],
       sections: [
