@@ -22,7 +22,7 @@
     return `<div><dt>${label}</dt><dd>${content}</dd></div>`;
   }).join(''));
   list('skillGroups', data.skills.map((group) => `<section class="skill-group"><h3>${group.title}</h3><ul>${group.items.map((item) => `<li>${item}</li>`).join('')}</ul></section>`).join(''));
-  list('strengths', data.strengths.map((item) => `<article class="strength reveal"><span class="strength-no">${item.no}</span><h3>${item.title}<small>${item.ko}</small></h3><p>${item.text}</p><ul>${item.refs.map((ref) => `<li>${ref}</li>`).join('')}</ul></article>`).join(''));
+  list('strengths', data.strengths.map((item) => `<article class="strength reveal"><span class="strength-no">${item.no}</span><h3>${item.title}<small>${item.ko}</small></h3><p>${item.text}</p>${(item.refs || []).length ? `<ul>${item.refs.map((ref) => `<li>${ref}</li>`).join('')}</ul>` : ''}</article>`).join(''));
 
   /* ---------- EXPERIENCE ---------- */
   list('experiences', data.experiences.map((item, index) => `
