@@ -816,6 +816,23 @@ window.portfolioData = {
         ]
       },
       links: { github: "https://github.com/chae-ring/2025_SEASONTHON_TEAM_87_BE" }
+    },
+    {
+      id: "decko",
+      type: "DESKTOP APP",
+      title: "Decko (덱코)",
+      summary: "AI 에이전트와 대화하며 발표 자료를 웹으로 만들고, 같은 모양의 편집 가능한 PPTX로 내보내는 데스크톱 앱입니다. 4명이 함께 개발했고 처음 화면, 템플릿 관리, 사용 설명서를 맡았습니다.",
+      image: "./assets/media/decko-make.webp",
+      tech: ["React", "TypeScript", "Tauri", "Rust", "Zustand", "Vite", "pptxgenjs"],
+      period: "2026.11 — Present",
+      role: "Frontend",
+      people: "4명",
+      detail: "주제를 적으면 에이전트가 슬라이드를 구성하고, 내보낸 PPTX는 글상자와 도형 하나하나를 PowerPoint에서 바로 고칠 수 있습니다.",
+      functionIntro: [
+        "Decko(덱코)는 주제를 적으면 AI 에이전트가 표지부터 차트·표 슬라이드까지 구성하고, 슬라이드를 짚어서 수정하거나 팀원과 함께 검토한 뒤 PowerPoint에서 바로 고칠 수 있는 PPTX로 내보내는 데스크톱 앱입니다. Tauri(Rust)와 React·TypeScript로 만들었습니다.",
+        "4명이 함께 개발했고, 앱의 처음 화면(덱 목록·폴더·휴지통), 템플릿 관리(샘플 템플릿·직접 만들기·PPTX 템플릿 가져오기), 사용 설명서 정리를 맡았습니다."
+      ],
+      links: { github: "https://github.com/deckoparty/decko", demo: "https://decko.party/" }
     }
   ],
   archiveProjects: [
@@ -824,7 +841,8 @@ window.portfolioData = {
     { type: "PWA", title: "HAB-EAT", subtitle: "AI 음식 인식과 영양 기록으로 건강한 식습관 형성을 돕는 서비스", id: "habeat" },
     { type: "WEB", title: "tikitaka", subtitle: "강의 중 질문과 필기를 연결하고, AI 질문 분류와 유사 질문 탐색으로 수업 참여와 복습을 돕는 학습 플랫폼", id: "tikitaka" },
     { type: "WEB", title: "프로젝트 우당탕탕", subtitle: "지역의 프로젝트 의뢰부터 참여·운영·기록까지 연결하는 협업 플랫폼", id: "udangtang" },
-    { type: "WEB APP", title: "Bluffing", subtitle: "마피아 게임 규칙을 활용한 세대 간 소통형 실시간 채팅·투표 서비스", id: "bluffing" }
+    { type: "WEB APP", title: "Bluffing", subtitle: "마피아 게임 규칙을 활용한 세대 간 소통형 실시간 채팅·투표 서비스", id: "bluffing" },
+    { type: "DESKTOP APP", title: "Decko", subtitle: "AI 에이전트와 대화하며 발표 자료를 만들고 편집 가능한 PPTX로 내보내는 데스크톱 앱", id: "decko" }
   ],
   contacts: { email: "ycl0514@naver.com", github: "https://github.com/chae-ring", linkedin: "https://www.linkedin.com/", formEndpoint: "https://formsubmit.co/ycl0514@naver.com" }
 };
@@ -842,7 +860,7 @@ Object.assign(window.portfolioData, {
     { no: "03", title: "Resilient External Data", ko: "외부 데이터 안정성", text: "외부 API가 비거나 호출 제한이 있어도 서비스가 멈추지 않도록 적재·캐싱하고, 축적한 기록으로 누락 구간을 보완합니다.", refs: ["버스온단", "GIS 대시보드"] },
     { no: "04", title: "AI & Search", ko: "AI 연동 · 검색", text: "임베딩을 미리 저장하고 pgvector 코사인 거리로 범위를 좁혀 유사 질문을 찾습니다. 검색은 실측 비교로 Full-Text Index를 선택했습니다.", refs: ["tikitaka", "Hab-eat"] }
   ],
-  projectOrder: ["tikitaka", "mcm-moments", "udangtang", "busondan", "bluffing", "habeat"]
+  projectOrder: ["tikitaka", "decko", "mcm-moments", "udangtang", "busondan", "bluffing", "habeat"]
 });
 
 (() => {
@@ -930,6 +948,21 @@ Object.assign(window.portfolioData, {
         { src: M + "bluffing-chat.png", caption: "실시간 채팅", phone: true },
         { src: M + "bluffing-vote.png", caption: "투표", phone: true },
         { src: M + "bluffing-result.png", caption: "결과", phone: true }
+      ]
+    },
+    decko: {
+      tagline: "AI 에이전트와 함께 만드는 발표 자료 데스크톱 앱",
+      domain: "Desktop · AI",
+      cover: { type: "image", src: M + "decko-make.webp", fit: "contain" },
+      highlights: [
+        "처음 화면에서 덱을 폴더·즐겨찾기로 정리하고, 여러 개를 골라 휴지통으로 보내거나 복원·영구 삭제",
+        "템플릿 관리에서 샘플 템플릿 선택, 직접 만들기, PPTX를 템플릿으로 가져오기 지원",
+        "세로(A4) 이력서와 카드뉴스 덱은 목록 표지와 미리보기를 쪽 모양 그대로 표시"
+      ],
+      gallery: [
+        { src: M + "decko-app.webp", caption: "편집 화면" },
+        { src: M + "decko-pin.webp", caption: "짚어서 수정" },
+        { src: M + "decko-review.webp", caption: "함께 검토" }
       ]
     },
     habeat: {
