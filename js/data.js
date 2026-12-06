@@ -31,7 +31,7 @@ window.portfolioData = {
       skills: ["Java·Spring Boot", "React·Vite", "PostgreSQL", "Naver Maps API", "ESP32-S3 센서 데이터", "AWS·Docker", "GitHub Actions"]
     },
     {
-      id: "goormthon-univ", title: "구름톤UNIV 4기", company: "구름톤UNIV 4기 백엔드 개발", period: "Mar 2025 — Sep 2025",
+      id: "goormthon-univ", title: "구름톤UNIV 4기", company: "대학생 IT 연합 동아리 · 백엔드 미르미", period: "Mar 2025 — Sep 2025",
       description: "교내 FAIL 세미나에서 배움과 실패 경험을 나누고, 연합 스터디로 Docker·Kubernetes를 학습했습니다. 시즌톤에서는 BE 팀장으로 Bluffing의 실시간 채팅·투표 백엔드를 구현했습니다.",
       highlights: ["교내 FAIL 세미나에서 개발 과정의 실패와 배운 점을 공유하고, 구성원들의 경험을 함께 돌아보는 자리 마련", "연합 스터디에서 Docker와 Kubernetes의 핵심 개념을 학습하며 컨테이너 기반 배포·오케스트레이션 이해 확장", "Bluffing BE 팀장으로 STOMP WebSocket·JWT 연결 인증, 사용자 매칭 대기열, 게임 단계 타이머를 구현", "기획·프론트엔드 파트와 기능 및 데이터 흐름을 조율해 세대 간 대화와 투표를 연결하는 실시간 서비스 구현"],
       skills: ["Java·Spring Boot", "Spring WebSocket·STOMP", "JWT", "매칭 대기열·비동기 처리", "Docker", "Kubernetes 기초", "팀 리딩·파트 협업"]
