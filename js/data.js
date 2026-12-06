@@ -932,7 +932,7 @@ Object.assign(window.portfolioData, {
         { src: M + "mcm-home.jpg", caption: "홈", phone: true },
         { src: M + "mcm-register.jpg", caption: "제품 시리얼 등록", phone: true },
         { src: M + "mcm-story.jpg", caption: "구매 사연 기록", phone: true },
-        { src: M + "mcm-artwork.png", caption: "AI 아트워크 보증서", phone: true },
+        { src: M + "mcm-artwork.jpg", caption: "AI 아트워크 보증서", phone: true },
         { src: M + "mcm-collections.png", caption: "My Collection", phone: true },
         { src: M + "mcm-recommendation.jpg", caption: "다음 컬렉션 추천", phone: true }
       ],
