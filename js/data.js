@@ -821,16 +821,52 @@ window.portfolioData = {
       id: "decko",
       type: "DESKTOP APP",
       title: "Decko",
-      summary: "AI 에이전트와 대화하며 발표 자료를 웹으로 만들고, 같은 모양의 편집 가능한 PPTX로 내보내는 데스크톱 앱입니다. 4명이 함께 개발했고 처음 화면, 템플릿 관리, 사용 설명서를 맡았습니다.",
+      summary: "AI 에이전트와 대화하며 발표 자료를 웹으로 만들고, 같은 모양의 편집 가능한 PPTX로 내보내는 데스크톱 앱입니다. 직접 써 보며 불편한 점을 찾고 AI 에이전트와 함께 고쳐 나갔습니다.",
       image: "./assets/media/decko-make.webp",
       tech: ["React", "TypeScript", "Tauri", "Rust", "Zustand", "Vite", "pptxgenjs"],
       period: "2026.11 — Present",
-      role: "Frontend",
+      role: "Developer",
       people: "4명",
-      detail: "주제를 적으면 에이전트가 슬라이드를 구성하고, 내보낸 PPTX는 글상자와 도형 하나하나를 PowerPoint에서 바로 고칠 수 있습니다.",
+      detail: "발표 자료를 직접 만들어 쓰며 불편했던 점을 AI 에이전트와 함께 개선했습니다.",
       functionIntro: [
         "Decko는 주제를 적으면 AI 에이전트가 표지부터 차트·표 슬라이드까지 구성하고, 슬라이드를 짚어서 수정하거나 팀원과 함께 검토한 뒤 PowerPoint에서 바로 고칠 수 있는 PPTX로 내보내는 데스크톱 앱입니다. Tauri(Rust)와 React·TypeScript로 만들었습니다.",
-        "4명이 함께 개발했고, 앱의 처음 화면(덱 목록·폴더·휴지통), 템플릿 관리(샘플 템플릿·직접 만들기·PPTX 템플릿 가져오기), 사용 설명서 정리를 맡았습니다."
+        "4명이 함께 개발하는 프로젝트에 참여해, 포트폴리오와 이력서 덱을 Decko로 직접 만들어 보면서 불편했던 점을 찾고 AI 에이전트와 함께 고쳤습니다. 처음 화면, 템플릿 관리, 세로 문서 미리보기, 사용 설명서를 주로 다듬었습니다."
+      ],
+      sections: [
+        {
+          title: "1. AI와 만드는 발표 자료 — 주제에서 덱까지",
+          paragraphs: [
+            "주제를 적으면 에이전트가 표지부터 차트와 표 슬라이드까지 구성합니다. 에이전트는 Claude Code를 기본으로 쓰고 Codex CLI나 Gemini CLI로 바꿀 수 있습니다."
+          ],
+          bullets: [
+            "슬라이드에서 펜으로 동그라미를 치고 의견을 남기면 그 부분만 다시 그리는 ‘짚어서 수정’",
+            "3D 장면과 인터랙티브 차트를 슬라이드 한 장에 담는 움직이는 슬라이드",
+            "링크 하나로 팀원을 초대하고 슬라이드마다 검토 상태를 관리하는 함께 검토",
+            "지난 버전과 나란히 비교하고 필요한 슬라이드만 되돌리는 버전 비교"
+          ]
+        },
+        {
+          title: "2. PowerPoint 호환 — 내보낸 파일을 그대로 편집",
+          paragraphs: [
+            "슬라이드를 HTML로 만들고, 내보낼 때 글상자·도형·표 하나하나를 PowerPoint에서 바로 고칠 수 있는 PPTX로 변환합니다."
+          ],
+          bullets: [
+            "덱 하나를 PowerPoint(.pptx), PDF(.pdf), HTML(.html) 세 형식으로 내보내기",
+            "내보낸 PPTX의 요소가 그림이 아니라 따로 편집되는 글상자와 도형으로 남음"
+          ]
+        },
+        {
+          title: "3. 직접 써 보며 고친 것 — 사용하면서 찾은 불편을 AI와 개선",
+          paragraphs: [
+            "포트폴리오와 이력서 덱을 Decko로 직접 만들며 막히는 지점을 찾았고, AI 에이전트와 함께 원인을 짚어 고쳤습니다."
+          ],
+          bullets: [
+            "처음 화면: 덱을 폴더·즐겨찾기로 정리하고, 여러 개를 골라 휴지통으로 보내거나 복원·영구 삭제",
+            "템플릿 관리: 샘플 템플릿 선택, 직접 만들기, PPTX를 템플릿으로 가져오기",
+            "세로(A4) 이력서와 카드뉴스 덱의 목록 표지·미리보기를 쪽 모양 그대로 표시",
+            "사용 설명서를 짧은 갈래와 표로 다시 정리"
+          ]
+        }
       ],
       links: { github: "https://github.com/deckoparty/decko", demo: "https://decko.party/" }
     }
@@ -955,9 +991,9 @@ Object.assign(window.portfolioData, {
       domain: "Desktop · AI",
       cover: { type: "image", src: M + "decko-make.webp", fit: "contain" },
       highlights: [
-        "처음 화면에서 덱을 폴더·즐겨찾기로 정리하고, 여러 개를 골라 휴지통으로 보내거나 복원·영구 삭제",
-        "템플릿 관리에서 샘플 템플릿 선택, 직접 만들기, PPTX를 템플릿으로 가져오기 지원",
-        "세로(A4) 이력서와 카드뉴스 덱은 목록 표지와 미리보기를 쪽 모양 그대로 표시"
+        "포트폴리오와 이력서 덱을 직접 만들어 보며 찾은 불편을 AI 에이전트와 함께 개선",
+        "처음 화면의 폴더·휴지통과 템플릿 관리(샘플·직접 만들기·PPTX 가져오기)를 다듬음",
+        "세로(A4) 이력서와 카드뉴스 덱의 미리보기를 쪽 모양 그대로 표시"
       ],
       gallery: [
         { src: M + "decko-app.webp", caption: "편집 화면" },
