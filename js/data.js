@@ -820,7 +820,7 @@ window.portfolioData = {
     {
       id: "decko",
       type: "DESKTOP APP",
-      title: "Decko (덱코)",
+      title: "Decko",
       summary: "AI 에이전트와 대화하며 발표 자료를 웹으로 만들고, 같은 모양의 편집 가능한 PPTX로 내보내는 데스크톱 앱입니다. 4명이 함께 개발했고 처음 화면, 템플릿 관리, 사용 설명서를 맡았습니다.",
       image: "./assets/media/decko-make.webp",
       tech: ["React", "TypeScript", "Tauri", "Rust", "Zustand", "Vite", "pptxgenjs"],
@@ -829,7 +829,7 @@ window.portfolioData = {
       people: "4명",
       detail: "주제를 적으면 에이전트가 슬라이드를 구성하고, 내보낸 PPTX는 글상자와 도형 하나하나를 PowerPoint에서 바로 고칠 수 있습니다.",
       functionIntro: [
-        "Decko(덱코)는 주제를 적으면 AI 에이전트가 표지부터 차트·표 슬라이드까지 구성하고, 슬라이드를 짚어서 수정하거나 팀원과 함께 검토한 뒤 PowerPoint에서 바로 고칠 수 있는 PPTX로 내보내는 데스크톱 앱입니다. Tauri(Rust)와 React·TypeScript로 만들었습니다.",
+        "Decko는 주제를 적으면 AI 에이전트가 표지부터 차트·표 슬라이드까지 구성하고, 슬라이드를 짚어서 수정하거나 팀원과 함께 검토한 뒤 PowerPoint에서 바로 고칠 수 있는 PPTX로 내보내는 데스크톱 앱입니다. Tauri(Rust)와 React·TypeScript로 만들었습니다.",
         "4명이 함께 개발했고, 앱의 처음 화면(덱 목록·폴더·휴지통), 템플릿 관리(샘플 템플릿·직접 만들기·PPTX 템플릿 가져오기), 사용 설명서 정리를 맡았습니다."
       ],
       links: { github: "https://github.com/deckoparty/decko", demo: "https://decko.party/" }
