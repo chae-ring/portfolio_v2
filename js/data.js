@@ -1,6 +1,6 @@
 /* 이 파일의 데이터만 수정하면 포트폴리오 전체 콘텐츠를 갱신할 수 있습니다. */
 window.portfolioData = {
-  intro: "실시간 메시지의 중복·누락 원인을 찾아 전송과 저장의 경계를 나누고, 복구 흐름까지 구현해 온 백엔드 개발자입니다.",
+  intro: "사용자에게는 자연스러운 경험을, 서비스에는 안정적인 기반을 제공하는 백엔드 개발자입니다.",
   currentRole: "현장실습 - Developer",
   currentCompany: "@ 시선아이티",
   currentPeriod: "2026.07 — Present",
@@ -887,7 +887,7 @@ window.portfolioData = {
  * ─────────────────────────────────────────────────────────────── */
 Object.assign(window.portfolioData, {
   role: "Backend Developer",
-  headline: "데이터가 끊기지 않는 서비스를 만드는 백엔드 개발자",
+  headline: "보이지 않는 곳에서 더 나은 경험을 설계합니다.",
   strengths: [
     { no: "01", title: "Data Integrity", ko: "데이터 정합성", text: "데이터의 정확성과 일관성을 중요하게 생각합니다. 데이터 간의 관계와 제약 조건을 고려하고, 예외 상황에서도 신뢰할 수 있는 데이터 처리 구조를 설계합니다." },
     { no: "02", title: "Scalable Architecture", ko: "확장 가능한 아키텍처", text: "서비스의 현재 요구사항뿐만 아니라 변화하는 운영 환경을 고려합니다. 기능 간 의존성을 줄이고, 서비스의 성장에 유연하게 대응할 수 있는 구조를 고민합니다." },
